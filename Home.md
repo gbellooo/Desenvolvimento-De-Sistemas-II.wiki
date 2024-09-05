@@ -1,3 +1,5 @@
-Welcome to the Desenvolvimento-De-Sistemas-II 
+Desenvolvimento-De-Sistemas-II / Turma 03J
 
-# Integrantes
+# Integrante
+- Gabriel Bello Domingues - 10416808
+- Samuel Patto MM Ferreira - 10390168
