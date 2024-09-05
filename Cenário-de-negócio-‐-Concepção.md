@@ -1,3 +1,7 @@
+# Integrante
+- Gabriel Bello Domingues - 10416808
+- Samuel Patto MM Ferreira - 10390168
+
 # Problema ou Oportunidade Percebida:
 Muitas empresas, especialmente de pequeno e médio porte, precisam gerenciar tarefas e projetos de maneira organizada, mas não têm acesso a ferramentas robustas como o Jira devido à complexidade ou custo.
 
