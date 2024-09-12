@@ -1,4 +1,6 @@
 TG1
+
+
 1. 
 Administrador:
 * Gerenciar Usuários: O administrador pode gerenciar as contas dos usuários, incluindo adicionar, remover ou editar perfis. 
