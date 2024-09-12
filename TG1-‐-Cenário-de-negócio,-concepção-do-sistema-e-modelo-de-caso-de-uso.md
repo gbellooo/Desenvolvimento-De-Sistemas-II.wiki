@@ -2,19 +2,19 @@ TG1
 
 
 1. 
-Administrador:
+### Administrador:
 - Gerenciar Usuários: O administrador pode gerenciar as contas dos usuários, incluindo adicionar, remover ou editar perfis.
  
-Gerente de Projeto:
+### Gerente de Projeto:
 - Criar Projeto: O gerente de projeto pode iniciar novos projetos no sistema, definindo metas e escopo.
 - Atribuir Tarefas: O gerente de projeto pode distribuir tarefas entre os membros da equipe.
 - Gerar Relatórios: O gerente pode criar relatórios de progresso para acompanhar o desempenho do projeto.
 - Atualizar Tarefas: O gerente de projeto pode fazer modificações nas tarefas, ajustando prazos ou detalhes de entrega.
  
-Membro da Equipe:
+### Membro da Equipe:
 - Atualizar Tarefas: Membros da equipe podem atualizar o status de suas tarefas conforme realizam o trabalho. 
 
-Cliente:
+### Cliente:
 - Visualizar Progresso do Projeto: O cliente pode visualizar o andamento do projeto para garantir que as metas estão sendo cumpridas.
 
 2.
