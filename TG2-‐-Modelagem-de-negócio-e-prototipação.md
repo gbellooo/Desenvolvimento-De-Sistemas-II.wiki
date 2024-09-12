@@ -43,7 +43,7 @@ https://www.figma.com/design/Kos3T12hazMovQcxZHOiiA/Untitled?node-id=0-1&t=m1l1b
 2- Além disso, será possível visualizar quem é o responsável pela tarefa, quem é o gestor do projeto, e também verificar as datas limites e iniciais, garantindo que todos os envolvidos estejam cientes dos prazos e responsabilidades.
 
 
-![Captura de Tela 2024-09-12 às 20 24 47](https://github.com/user-attachments/assets/38cc1d14-1580-479e-aa6c-640cc6131571)
+## ![Captura de Tela 2024-09-12 às 20 24 47](https://github.com/user-attachments/assets/38cc1d14-1580-479e-aa6c-640cc6131571)
 
 1- O cliente terá uma visão gráfica do andamento do seu projeto, o que permitirá acompanhar as atualizações de progresso de forma clara e objetiva, mantendo-o informado sobre o status geral.
 
