@@ -11,6 +11,9 @@ A modelagem da classe Usuário e suas subclasses foi pensada para facilitar a im
 
 No geral, a modelagem busca refletir as principais funções do sistema, como gerenciamento, atribuição e monitoramento de tarefas, de forma organizada e eficiente.
 
+
+***
+
 ### Prototipação:
 https://www.figma.com/design/Kos3T12hazMovQcxZHOiiA/Untitled?node-id=0-1&t=m1l1bitzsqGSt3Dl-1
 
