@@ -31,10 +31,14 @@ https://www.figma.com/design/Kos3T12hazMovQcxZHOiiA/Untitled?node-id=0-1&t=m1l1b
 7- O nome do projeto será exibido de forma destacada, para que o usuário saiba exatamente em qual projeto está trabalhando ou visualizando naquele momento.
 
 
+***
+
 ![Captura de Tela 2024-09-12 às 20 24 29](https://github.com/user-attachments/assets/1779cb4e-e272-4380-9b45-ce6531a814f2)
 
 1- Haverá um quadro dedicado onde o usuário poderá visualizar todas as tarefas às quais está atribuído. Esse quadro permitirá que as tarefas sejam abertas para visualização detalhada ou edição, facilitando o gerenciamento individual das atividades.
 
+
+***
 
 ![Captura de Tela 2024-09-12 às 20 24 38](https://github.com/user-attachments/assets/2b79a95d-50ba-4bd8-b5c2-517af11f4a92)
 
@@ -43,7 +47,9 @@ https://www.figma.com/design/Kos3T12hazMovQcxZHOiiA/Untitled?node-id=0-1&t=m1l1b
 2- Além disso, será possível visualizar quem é o responsável pela tarefa, quem é o gestor do projeto, e também verificar as datas limites e iniciais, garantindo que todos os envolvidos estejam cientes dos prazos e responsabilidades.
 
 
-## ![Captura de Tela 2024-09-12 às 20 24 47](https://github.com/user-attachments/assets/38cc1d14-1580-479e-aa6c-640cc6131571)
+***
+
+![Captura de Tela 2024-09-12 às 20 24 47](https://github.com/user-attachments/assets/38cc1d14-1580-479e-aa6c-640cc6131571)
 
 1- O cliente terá uma visão gráfica do andamento do seu projeto, o que permitirá acompanhar as atualizações de progresso de forma clara e objetiva, mantendo-o informado sobre o status geral.
 
