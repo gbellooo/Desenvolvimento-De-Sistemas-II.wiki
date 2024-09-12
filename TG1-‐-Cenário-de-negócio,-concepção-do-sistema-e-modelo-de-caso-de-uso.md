@@ -13,6 +13,8 @@ Cliente:
 * Visualizar Progresso do Projeto: O cliente pode visualizar o andamento do projeto para garantir que as metas estão sendo cumpridas.
 
 2.
+No sistema TaskFlow, o Administrador gerencia os usuários, permitindo criar, editar ou remover contas. O Gerente de Projeto cria novos projetos, atribui tarefas à equipe, atualiza o status das tarefas e gera relatórios para acompanhar o progresso. Os Membros da Equipe atualizam o status das tarefas que estão realizando, enquanto o Cliente pode visualizar o andamento do projeto, garantindo que tudo esteja de acordo com as expectativas.
+
 
 ![Captura de Tela 2024-09-04 às 22 28 48](https://github.com/user-attachments/assets/499e87e0-e36a-46b0-a156-522f6cb7debe)
 
