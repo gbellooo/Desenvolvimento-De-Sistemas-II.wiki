@@ -58,3 +58,76 @@ Toda atualização de tarefa deve ser registrada com data, hora e o nome do usu�
 
 # Especificação de requisitos
 
+## Requisitos Funcionais:
+
+### Caso de Uso: Visualizar Andamento do Projeto
+Descrição: O sistema deve permitir ao usuário visualizar o andamento do projeto em formato de gráfico.
+
+Ator: Usuário autenticado.
+
+Fluxo principal:
+- O usuário faz login no sistema.
+- O sistema carrega e exibe o gráfico de andamento do projeto.
+- O gráfico mostra tarefas concluídas, em andamento e não iniciadas.
+
+### Caso de Uso: Atribuir Tarefas
+Descrição: O gerente de projeto pode atribuir tarefas aos membros da equipe.
+
+Ator: Gerente de projeto.
+
+Fluxo principal:
+- O gerente acessa o quadro de tarefas.
+- O gerente seleciona uma tarefa e escolhe os membros da equipe para atribuir.
+- A tarefa é atualizada com o novo responsável.
+
+### Caso de Uso: Comentários em Tarefas
+Descrição: O usuário pode adicionar comentários e mensagens sobre o andamento de uma tarefa específica.
+
+Ator: Usuário autenticado.
+
+Fluxo principal:
+- O usuário abre uma tarefa atribuída a ele.
+- O usuário adiciona um comentário sobre o progresso ou uma atualização da tarefa.
+- O sistema armazena o comentário e o exibe aos outros membros da equipe envolvidos.
+
+### Caso de Uso: Visualização pelo Cliente
+Descrição: O cliente pode visualizar o andamento de seu projeto.
+
+Ator: Cliente.
+
+Fluxo principal:
+- O cliente faz login no sistema.
+- O cliente seleciona o projeto desejado.
+- O sistema exibe um gráfico do progresso do projeto e as atualizações recentes.
+
+## Requisitos Não Funcionais:
+### Segurança
+O sistema deve exigir autenticação por senha para todos os usuários.
+Usuários com perfil de gerente devem utilizar autenticação de dois fatores.
+As senhas dos usuários devem ser alteradas mensalmente.
+
+### Usabilidade
+A interface deve ser compatível com diferentes dispositivos (desktop, tablet, celular).
+O design deve ser intuitivo e permitir navegação fácil e rápida entre as funcionalidades.
+As cores e contrastes devem ser otimizados para evitar dificuldades de leitura para usuários com daltonismo.
+
+### Desempenho
+O sistema deve carregar gráficos e atualizações de tarefas em até 5 segundos.
+O tempo de resposta ao salvar atualizações de tarefas deve ser inferior a 2 segundos.
+
+### Confiabilidade
+O sistema deve operar de forma contínua, com tolerância a falhas de conexão.
+Em caso de falhas, os dados devem ser armazenados localmente e sincronizados quando a conexão for restabelecida.
+
+## Regras de Negócio:
+### Atribuição de Tarefas:
+Somente o gerente de projeto pode atribuir ou modificar a atribuição de tarefas.
+
+### Visualização do Cliente:
+O cliente tem acesso apenas às informações do seu próprio projeto e tarefas.
+
+### Controle de Prazos:
+Tarefas com prazos ultrapassados devem ser automaticamente sinalizadas para o gerente de projeto e os responsáveis devem ser notificados.
+
+### Registro de Atualizações:
+Toda alteração em uma tarefa deve ser registrada com data, hora e o nome do responsável pela alteração, para fins de auditoria.
