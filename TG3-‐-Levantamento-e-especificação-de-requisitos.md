@@ -58,6 +58,10 @@ Toda atualização de tarefa deve ser registrada com data, hora e o nome do usu�
 
 # Especificação de requisitos
 
+[Formalização de requisitos.docx](https://github.com/user-attachments/files/17063801/Formalizacao.de.requisitos.docx)
+
+[exemplo_especificacao_complementar.docx](https://github.com/user-attachments/files/17063775/exemplo_especificacao_complementar.docx)
+
 ## Requisitos Funcionais:
 
 ### Caso de Uso: Visualizar Andamento do Projeto
