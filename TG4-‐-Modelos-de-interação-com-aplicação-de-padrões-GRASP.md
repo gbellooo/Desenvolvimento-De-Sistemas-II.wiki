@@ -1,5 +1,6 @@
-# Diagrama de sequência
-img
+# Diagrama de Sequência
+![Diagrama de sequência](https://github.com/user-attachments/assets/0b7242f4-76fc-4cb4-908b-61922a592e11)
+
 
 # Aplicação dos Padrões GRASP no TaskFlow
 ### Especialista em Informação
