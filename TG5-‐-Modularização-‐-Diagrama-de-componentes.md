@@ -1,5 +1,5 @@
 # Diagrama de componentes
-(img)
+![image](https://github.com/user-attachments/assets/9a7f65b9-6be2-4755-b660-7ceb049ac164)
 
 # Descrição do motivo de um componente estar conectado a outro
 ## **Interface do Usuário – Controlador Central**
